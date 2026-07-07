@@ -1,4 +1,8 @@
 import sqlite3
+import os
+
+# Ensure database folder exists
+os.makedirs("database", exist_ok=True)
 
 
 # Create Database and Tables
